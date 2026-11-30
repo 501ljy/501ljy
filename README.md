@@ -1,4 +1,3 @@
-
 # 안녕하세요, 이준용입니다 👋
 
 사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 있습니다. 프로덕트 디자이너(UX/UI)로 성장하고 있어요.
@@ -60,40 +59,23 @@ Figma로 화면 흐름을 만들고, 웹 퍼블리싱에서는 AI 검색 팝업�
 
 | 도구·기술 | 프로젝트에서의 쓰임 |
 | --- | --- |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/figma.svg" alt="" width="15" height="15"> Figma Design | 사용자 흐름, 와이어프레임, 반응형 UI와 컴포넌트를 설계했습니다. 항공권 카드, 검색 팝업, 선택 요약처럼 상태 변화가 있는 화면을 정리했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/figma.svg" alt="" width="15" height="15"> Figma Make | 검색, 팝업, 화면 전환의 인터랙션을 빠르게 프로토타이핑하고 구현 방향을 확인했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/figma.svg" alt="" width="15" height="15"> Figma Sites | 디자인 결과를 웹 형태로 확인하고 공유하는 데 활용했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/photoshop/photoshop-original.svg" alt="" width="15" height="15"> Photoshop | 프로젝트의 시각 자료 편집에 활용했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v11.15.0/icons/openai.svg" alt="" width="15" height="15"> Codex | 디자인 시안을 바탕으로 HTML·CSS·JavaScript를 수정하고, 반응형 레이아웃과 모션을 구현하며 화면별 동작을 점검하는 데 활용했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v11.15.0/icons/openai.svg" alt="" width="15" height="15"> ChatGPT · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/claude.svg" alt="" width="15" height="15"> Claude | ChatGPT로 문제 가설, 사용자 흐름, 문구와 실험 설계를 구체화했습니다. Claude로 요구사항, 코드·문서를 검토하고 구현 대안을 탐색했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" width="15" height="15"> VS Code · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/git.svg" alt="" width="15" height="15"> Git · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/github.svg" alt="" width="15" height="15"> GitHub | 로컬 코드 편집과 디버깅, 변경 이력 관리 및 팀 협업에 활용했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/html5.svg" alt="" width="15" height="15"> HTML · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/css.svg" alt="" width="15" height="15"> CSS · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/javascript.svg" alt="" width="15" height="15"> JavaScript | HTML로 페이지와 카드·드로어 구조를 구성하고, CSS로 반응형 레이아웃과 상태·모션을 구현했습니다. JavaScript로 조건 수정, 필터, 항공권 선택 및 요약 상태를 연결했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/react.svg" alt="" width="15" height="15"> React · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/typescript.svg" alt="" width="15" height="15"> TypeScript · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/tailwindcss.svg" alt="" width="15" height="15"> Tailwind CSS | 화면과 상태를 재사용 가능한 컴포넌트로 관리하기 위해 팀 프론트엔드 기술 방향으로 검토했습니다. 공개 항공권 목록 퍼블리싱은 HTML·CSS·JavaScript 기반입니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/googlegemini.svg" alt="" width="15" height="15"> Gemini API | 자연어에서 일정·예산·출발지 등 검색 조건을 추출하고, 누락 조건을 확인하는 AI 검색 흐름에 활용하는 구조를 설계했습니다. |
-| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/solid/magnifying-glass.svg" alt="" width="15" height="15"> SerpAPI | Google Flights 검색 결과에서 운임·항공사·출도착 시각 등의 데이터를 조회하고, 왕복 조합과 외부 예약 옵션을 확인하는 팀 API 흐름에 활용했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/springboot.svg" alt="" width="15" height="15"> Spring Boot · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/fastapi.svg" alt="" width="15" height="15"> FastAPI · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/redis.svg" alt="" width="15" height="15"> Redis | 팀 문서에서 Spring Boot는 서비스 API, FastAPI는 AI 조건 해석, Redis는 항공권 조회 결과 캐시를 위한 구조로 정의했습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/amazonec2.svg" alt="" width="15" height="15"> AWS EC2 · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/amazons3.svg" alt="" width="15" height="15"> S3 · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/amazonwebservices.svg" alt="" width="15" height="15"> CloudFront | 팀 문서에서 EC2는 서버 실행 환경, S3와 CloudFront는 여행지 이미지 저장·전달을 위한 구성으로 다뤘습니다. |
-| <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/notion.svg" alt="" width="15" height="15"> Notion · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/googleanalytics.svg" alt="" width="15" height="15"> GA4 · <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v14.15.0/icons/googletagmanager.svg" alt="" width="15" height="15"> GTM | Notion에 MVP 범위, 서비스 플로우, 회의 결정과 API 명세를 정리했습니다. GA4와 GTM은 웹 방문과 주요 사용자 행동을 측정할 기반을 마련하는 데 활용했습니다. |
+| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Design | 사용자 흐름, 와이어프레임, 반응형 UI와 컴포넌트를 설계했습니다. 항공권 카드, 검색 팝업, 선택 요약처럼 상태 변화가 있는 화면을 정리했습니다. |
+| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Make | 검색, 팝업, 화면 전환의 인터랙션을 빠르게 프로토타이핑하고 구현 방향을 확인했습니다. |
+| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Sites | 디자인 결과를 웹 형태로 확인하고 공유하는 데 활용했습니다. |
+| <img src="https://img.shields.io/badge/Ps-001E36?style=flat-square" alt="" width="19" height="15">&nbsp;Photoshop | 프로젝트의 시각 자료 편집에 활용했습니다. |
+| <img src="https://api.iconify.design/ri/openai-fill.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Codex | 디자인 시안을 바탕으로 HTML·CSS·JavaScript를 수정하고, 반응형 레이아웃과 모션을 구현하며 화면별 동작을 점검하는 데 활용했습니다. |
+| <img src="https://api.iconify.design/ri/openai-fill.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;ChatGPT · <img src="https://api.iconify.design/simple-icons/claude.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Claude | ChatGPT로 문제 가설, 사용자 흐름, 문구와 실험 설계를 구체화했습니다. Claude로 요구사항, 코드·문서를 검토하고 구현 대안을 탐색했습니다. |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" width="15" height="15">&nbsp;VS Code · <img src="https://api.iconify.design/simple-icons/git.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Git · <img src="https://api.iconify.design/simple-icons/github.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;GitHub | 로컬 코드 편집과 디버깅, 변경 이력 관리 및 팀 협업에 활용했습니다. |
+| <img src="https://api.iconify.design/simple-icons/html5.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;HTML · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" width="15" height="15">&nbsp;CSS · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="15" height="15">&nbsp;JavaScript | HTML로 페이지와 카드·드로어 구조를 구성하고, CSS로 반응형 레이아웃과 상태·모션을 구현했습니다. JavaScript로 조건 수정, 필터, 항공권 선택 및 요약 상태를 연결했습니다. |
+| <img src="https://api.iconify.design/simple-icons/react.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;React · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="15" height="15">&nbsp;TypeScript · <img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Tailwind CSS | 화면과 상태를 재사용 가능한 컴포넌트로 관리하기 위해 팀 프론트엔드 기술 방향으로 검토했습니다. 공개 항공권 목록 퍼블리싱은 HTML·CSS·JavaScript 기반입니다. |
+| <img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Gemini API | 자연어에서 일정·예산·출발지 등 검색 조건을 추출하고, 누락 조건을 확인하는 AI 검색 흐름에 활용하는 구조를 설계했습니다. |
+| <img src="https://api.iconify.design/lucide/search.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;SerpAPI | Google Flights 검색 결과에서 운임·항공사·출도착 시각 등의 데이터를 조회하고, 왕복 조합과 외부 예약 옵션을 확인하는 팀 API 흐름에 활용했습니다. |
+| <img src="https://api.iconify.design/simple-icons/springboot.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Spring Boot · <img src="https://api.iconify.design/simple-icons/fastapi.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;FastAPI · <img src="https://api.iconify.design/simple-icons/redis.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Redis | 팀 문서에서 Spring Boot는 서비스 API, FastAPI는 AI 조건 해석, Redis는 항공권 조회 결과 캐시를 위한 구조로 정의했습니다. |
+| <img src="https://api.iconify.design/lucide/server.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;AWS EC2 · <img src="https://api.iconify.design/lucide/database.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;S3 · <img src="https://api.iconify.design/lucide/cloud.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;CloudFront | 팀 문서에서 EC2는 서버 실행 환경, S3와 CloudFront는 여행지 이미지 저장·전달을 위한 구성으로 다뤘습니다. |
+| <img src="https://api.iconify.design/simple-icons/notion.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Notion · <img src="https://api.iconify.design/simple-icons/googleanalytics.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;GA4 · <img src="https://api.iconify.design/simple-icons/googletagmanager.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;GTM | Notion에 MVP 범위, 서비스 플로우, 회의 결정과 API 명세를 정리했습니다. GA4와 GTM은 웹 방문과 주요 사용자 행동을 측정할 기반을 마련하는 데 활용했습니다. |
 
 #### 회고
 
 초기에는 AI 항공권 추천을 중심으로 서비스를 설명했습니다. 경쟁 서비스를 살펴보면서 목적지 미정 탐색이 가능한지보다, **조건에 맞는 후보를 얼마나 쉽게 발견하고 왜 선택했는지 설명할 수 있는지**가 더 구체적인 설계 질문이 됐습니다. 이 판단을 바탕으로 AI 조건 확인, 후보 비교, 왕복 선택에 디자인과 구현 범위를 집중했습니다.
 
 다음 검증에서는 후보 확보율과 확보 후 선택 완료율을 함께 살펴볼 계획입니다. 후보를 찾는 단계에서 막히면 조건 입력과 추천 적합도를, 후보는 찾았지만 선택이 어렵다면 비교 정보와 선택 흐름을 먼저 개선합니다.
-
-
-
-<!--
-**501ljy/501ljy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
