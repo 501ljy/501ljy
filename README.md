@@ -59,9 +59,9 @@ Figma로 화면 흐름을 만들고, 웹 퍼블리싱에서는 AI 검색 팝업�
 
 | 도구·기술 | 프로젝트에서의 쓰임 |
 | --- | --- |
-| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Design | 사용자 흐름, 와이어프레임, 반응형 UI와 컴포넌트를 설계했습니다. 항공권 카드, 검색 팝업, 선택 요약처럼 상태 변화가 있는 화면을 정리했습니다. |
-| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Make | 검색, 팝업, 화면 전환의 인터랙션을 빠르게 프로토타이핑하고 구현 방향을 확인했습니다. |
-| <img src="https://api.iconify.design/simple-icons/figma.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Figma Sites | 디자인 결과를 웹 형태로 확인하고 공유하는 데 활용했습니다. |
+| <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15">&nbsp;Figma Design | 사용자 흐름, 와이어프레임, 반응형 UI와 컴포넌트를 설계했습니다. 항공권 카드, 검색 팝업, 선택 요약처럼 상태 변화가 있는 화면을 정리했습니다. |
+| <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15">&nbsp;Figma Make | 검색, 팝업, 화면 전환의 인터랙션을 빠르게 프로토타이핑하고 구현 방향을 확인했습니다. |
+| <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15">&nbsp;Figma Sites | 디자인 결과를 웹 형태로 확인하고 공유하는 데 활용했습니다. |
 | <img src="https://img.shields.io/badge/Ps-001E36?style=flat-square" alt="" width="19" height="15">&nbsp;Photoshop | 프로젝트의 시각 자료 편집에 활용했습니다. |
 | <img src="https://api.iconify.design/ri/openai-fill.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Codex | 디자인 시안을 바탕으로 HTML·CSS·JavaScript를 수정하고, 반응형 레이아웃과 모션을 구현하며 화면별 동작을 점검하는 데 활용했습니다. |
 | <img src="https://api.iconify.design/ri/openai-fill.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;ChatGPT · <img src="https://api.iconify.design/simple-icons/claude.svg?color=%23717D8F" alt="" width="15" height="15">&nbsp;Claude | ChatGPT로 문제 가설, 사용자 흐름, 문구와 실험 설계를 구체화했습니다. Claude로 요구사항, 코드·문서를 검토하고 구현 대안을 탐색했습니다. |
