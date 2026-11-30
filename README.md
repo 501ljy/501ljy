@@ -10,11 +10,11 @@
 
 ## 대표 프로젝트
 
-### 가보자GO · 목적지가 미정인 여행자를 위한 AI 기반 아시아 여행 탐색 및 추천
+### 가보자GO - 목적지가 미정인 여행자를 위한 AI 기반 아시아 여행 탐색 및 추천
 
-**팀 및 기여** · 4인 팀에서 UX/UI 디자인과 프론트엔드 담당  
-**작업 범위** · 문제 정의, 여행지 탐색과 항공권 선택 흐름 설계, Figma 프로토타이핑, 반응형 웹 퍼블리싱  
-**플랫폼** · 웹 · 모바일 웹
+**팀 및 기여** :  4인 팀에서 UX/UI 디자인과 프론트엔드 담당  
+**작업 범위** :  문제 정의, 여행지 탐색과 항공권 선택 흐름 설계, Figma 프로토타이핑, 반응형 웹 퍼블리싱  
+**플랫폼** :  Web · Mobile Web
 
 [웹사이트 보기](https://ljy501.cafe24.com/gaboja-go-main) · [Figma 디자인 보기](https://www.figma.com/design/M73Tb0qhNXzZdj1SsIRg4g/%EA%B0%80%EB%B3%B4%EC%9E%90GO---Design?node-id=0-1&t=DsvSIDmii7FtzswX-1)
 
