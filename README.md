@@ -6,6 +6,8 @@
 노션 : [바로가기](https://junyong123.notion.site/UX-UI-Product-Design-4228985d04d380f0aecac89443be452b)  
 포트폴리오 : [바로가기](https://ljy501.cafe24.com/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf)
 
+</br></br>
+
 ## 대표 프로젝트
 
 ## 가보자GO - 목적지가 미정인 여행자를 위한 AI 기반 아시아 여행 탐색 및 추천
