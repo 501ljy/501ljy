@@ -5,7 +5,6 @@
 
 이메일 : [501ljy@naver.com](mailto:501ljy@naver.com)  
 노션 : [바로가기](https://junyong123.notion.site/UX-UI-Product-Design-4228985d04d380f0aecac89443be452b)  
-이력서 : [바로가기](https://ljy501.cafe24.com/%EC%9D%B4%EB%A0%A5%EC%84%9C.pdf)  
 포트폴리오 : [바로가기](https://ljy501.cafe24.com/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf)
 
 </br>
