@@ -1,7 +1,7 @@
 # 안녕하세요, 이준용입니다 👋
 
-사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 많으며
-프로덕트 디자이너(UX/UI)로 성장하고 있어요.
+사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 많아
+프로덕트 디자이너(UX/UI)로 성장하는 중이예요.
 
 이메일 : [501ljy@naver.com](mailto:501ljy@naver.com)  
 노션 : [바로가기](https://junyong123.notion.site/UX-UI-Product-Design-4228985d04d380f0aecac89443be452b)  
