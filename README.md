@@ -2,6 +2,8 @@
 
 사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 있습니다. 프로덕트 디자이너(UX/UI)로 성장하고 있어요.
 
+</br>
+
 이메일 : [501ljy@naver.com](mailto:501ljy@naver.com)  
 노션 : [바로가기](https://junyong123.notion.site/UX-UI-Product-Design-4228985d04d380f0aecac89443be452b)  
 포트폴리오 : [바로가기](https://ljy501.cafe24.com/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf)
