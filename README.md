@@ -94,52 +94,36 @@
 
 ```mermaid
 flowchart TB
-    subgraph EVIDENCE\["1 · 설문에서 확인한 현상"]
-        direction LR
-        E1\["목적지 미정<br/>국가만 결정 35.2%<br/>목적지 없이 탐색 16.0%"]
-        E2\["어려웠던 단계<br/>후보 비교 35.2%<br/>후보 찾기 28.2%"]
-        E3\["지연과 함께 나타난 행동<br/>가격·시간 재확인 39.4%<br/>조건 재입력 33.3%"]
-    end
+    survey["`**설문에서 들은 이야기**
+국가만 정함 35.2% · 구체적 목적지 미정 19.7%
+가장 어려운 단계: 후보 비교 35.2% · 후보 찾기 28.2%
+결정에 부담을 준 행동: 가격·시간 재확인 39.4% · 조건 재입력 33.3%`"]
+    problem["`**어떤 문제가 있을까?**
+예산이나 일정이 있어도, 조건에 맞는 여행지를 찾아 고르기 어려울 수 있다.`"]
+    causes["`**왜 어려울까?**
+막연한 여행 계획을 검색 조건으로 입력하기 어렵거나,
+여행지마다 가격과 시간을 비교하기 어려울 수 있다.`"]
+    schedule["`**함께 살펴볼 점**
+휴가나 동행자 일정이 정해지지 않으면 결정이 늦어질 수 있다.`"]
+    design["`**어떻게 도울까?**
+AI가 이해한 조건을 확인하고 고친다.
+검색 방식을 바꿔도 입력한 조건을 유지한다.
+후보마다 가격·시간·추천 이유를 함께 보여준다.`"]
+    test["`**실제로 도움이 될까?**
+AI 검색과 일반 검색에서 조건에 맞는 후보를 찾고 최종 선택까지 하는지 비교한다.
+조건이 잘못 적용되거나 도중에 멈추는지도 살핀다.`"]
 
-    P\["2 · 문제 가설<br/>일부 조건은 있지만 유효 후보를<br/>발견·비교·선택하기 어렵다"]
+    survey --> problem --> causes --> design --> test
+    problem -.-> schedule
 
-    subgraph CAUSES\["3 · 가능한 원인과 대안 설명"]
-        direction LR
-        C1\["A · 모호한 여행 니즈를<br/>검색 조건으로 바꾸기 어렵다"]
-        C2\["B · 여행지와 항공권을<br/>같은 기준으로 비교하기 어렵다"]
-        C3\["C · 일정 미확정 등<br/>검색 UX 밖의 요인"]
-    end
-
-    R\["4 · 필요한 경험<br/>조건 확인·수정과 후보별<br/>가격·시간·추천 근거 비교"]
-    S\["5 · 솔루션 후보<br/>AI 대화와 조건 검색을 연결하고<br/>전환해도 입력 조건 유지"]
-    T\["6 · 비교 검증<br/>유효 후보 확보율 · 선택 완료율<br/>조건 오류 · 과업 중단"]
-    ALT\["대안 설명으로 기록<br/>제품이 해결할 수 있는 범위를 구분"]
-
-    E1 --> P
-    E2 --> P
-    E3 -. "연관성 단서" .-> P
-    P --> C1
-    P --> C2
-    P --> C3
-    C1 --> R
-    C2 --> R
-    C3 -.-> ALT
-    R --> S --> T
-
-    classDef evidence fill:#EFF6FF,stroke:#3B82F6,color:#1E3A8A,stroke-width:1.5px
-    classDef problem fill:#FFF7E6,stroke:#E6A23C,color:#7A4B00,stroke-width:2px
-    classDef cause fill:#F3F0FF,stroke:#8B75D7,color:#433477,stroke-width:1.5px
-    classDef experience fill:#ECFDF5,stroke:#35A879,color:#145A3B,stroke-width:1.5px
-    classDef solution fill:#E8F7F4,stroke:#159A85,color:#0C574B,stroke-width:2px
-    classDef validation fill:#F0F4F8,stroke:#64748B,color:#263445,stroke-width:1.5px
-    classDef caveat fill:#FFF1F2,stroke:#E87986,color:#7F2631,stroke-dasharray:4 3
-    class E1,E2,E3 evidence
-    class P problem
-    class C1,C2,C3 cause
-    class R experience
-    class S solution
-    class T validation
-    class ALT caveat
+    classDef surveyStyle fill:#EFF6FF,stroke:#3B82F6,color:#172B4D
+    classDef hypothesisStyle fill:#FFF7E6,stroke:#B7791F,color:#603D12
+    classDef designStyle fill:#ECFDF5,stroke:#27917D,color:#14594E
+    classDef contextStyle fill:#F4F5F7,stroke:#64748B,color:#263445,stroke-dasharray:4 3
+    class survey surveyStyle
+    class problem,causes hypothesisStyle
+    class design,test designStyle
+    class schedule contextStyle
 ```
 
 #### 원인 가설에서 디자인 결정으로
@@ -179,54 +163,45 @@ Figma로 화면 흐름을 만들고, 웹 퍼블리싱에서 AI 검색 팝업과 
 
 ```mermaid
 flowchart TB
-    HOME\["홈"]
+    home["메인 화면"]
 
-    subgraph SEARCH\["핵심 검색 여정"]
-        direction LR
-        AI\["AI 검색<br/>자연어 조건 입력·확인"]
-        FORM\["조건 검색<br/>조건 확인·수정"]
-        FLIGHTS\["항공권 목록<br/>필터 · 가는 편·오는 편"]
-        BOOKING\["예약 요약<br/>항공편·판매처 비교"]
-        PARTNER\["외부 예약처"]
+    aiSearch["`**AI로 검색하기**
+여행 조건을 말하고 확인`"]
+    formSearch["`**조건으로 검색하기**
+일정·예산 등을 직접 입력`"]
+    suggestions["추천 여행지 보기"]
+    countries["아시아 국가 둘러보기"]
+    destination["`**여행지 자세히 보기**
+소개·음식·명소`"]
+    saved["`**찜한 항목 보기**
+항공권·음식·명소`"]
+    account["로그인·회원가입"]
 
-        AI --> FLIGHTS
-        FORM --> FLIGHTS
-        AI -. "검색 방식 전환<br/>입력 조건 유지" .-> FORM
-        FLIGHTS --> BOOKING --> PARTNER
-    end
+    flights["`**항공권 고르기**
+필터로 목록을 좁히고 가는 편·오는 편 선택`"]
+    booking["`**예약 옵션 비교하기**
+선택한 항공편 확인·예약처별 가격 비교`"]
+    partner["예약처 사이트로 이동"]
 
-    subgraph DISCOVERY\["여행지 콘텐츠 탐색"]
-        direction LR
-        PICKS\["추천 여행지"]
-        COUNTRIES\["아시아 국가"]
-        DETAIL\["여행지 상세<br/>소개 · 음식 · 명소"]
-        COUNTRIES --> DETAIL
-    end
+    home --> aiSearch & formSearch & suggestions
+    home --> countries --> destination
+    home --> saved & account
+    aiSearch -.->|"조건 검색으로 바꿔도 입력값 유지"| formSearch
+    aiSearch --> flights
+    formSearch --> flights
+    suggestions --> flights
+    flights --> booking --> partner
 
-    subgraph PERSONAL\["계정과 저장"]
-        direction LR
-        WISHLIST\["위시리스트<br/>항공권 · 음식 · 명소"]
-        ACCOUNT\["로그인 · 회원가입"]
-    end
-
-    HOME --> AI
-    HOME --> FORM
-    HOME --> PICKS
-    HOME --> COUNTRIES
-    PICKS --> FLIGHTS
-    HOME --> WISHLIST
-    HOME --> ACCOUNT
-
-    classDef home fill:#172B4D,stroke:#172B4D,color:#FFFFFF,stroke-width:2px
-    classDef search fill:#EAF2FF,stroke:#4C78C8,color:#1E3A66,stroke-width:1.5px
-    classDef flight fill:#EAF7F4,stroke:#27917D,color:#14594E,stroke-width:1.5px
-    classDef content fill:#FFF4E8,stroke:#D68A3A,color:#704111,stroke-width:1.5px
-    classDef utility fill:#F2F4F7,stroke:#7B8794,color:#35404A,stroke-width:1.5px
-    class HOME home
-    class AI,FORM search
-    class FLIGHTS,BOOKING,PARTNER flight
-    class PICKS,COUNTRIES,DETAIL content
-    class WISHLIST,ACCOUNT utility
+    classDef homeStyle fill:#172B4D,stroke:#172B4D,color:#FFFFFF
+    classDef searchStyle fill:#EFF6FF,stroke:#4C78C8,color:#1E3A66
+    classDef bookingStyle fill:#EAF7F4,stroke:#27917D,color:#14594E
+    classDef destinationStyle fill:#FFF4E8,stroke:#D68A3A,color:#704111
+    classDef accountStyle fill:#F4F5F7,stroke:#64748B,color:#263445
+    class home homeStyle
+    class aiSearch,formSearch,suggestions searchStyle
+    class flights,booking,partner bookingStyle
+    class countries,destination destinationStyle
+    class saved,account accountStyle
 ```
 
 **팀 공동 설계 ERD**
