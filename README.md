@@ -29,7 +29,9 @@
 ![가보자GO AI 채팅의 데스크톱·태블릿·모바일 항공권 추천 화면](assets/gaboja-go/ai-chat.png)
 
 <details>
+    
 <summary>항공권 목록·예약처 비교·여행지 상세 화면 보기</summary>
+
 
 **항공권 목록**
 
