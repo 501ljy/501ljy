@@ -1,4 +1,4 @@
-# 안녕하세요, 이준용입니다. </br> 프로덕트 디자이너(UX/UI)로 성장하고 있어요. 👋
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a4429ad-eda0-47a3-9646-c418266b3c16" /># 안녕하세요, 이준용입니다. </br> 프로덕트 디자이너(UX/UI)로 성장하고 있어요. 👋
 
 사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 많습니다.
 
@@ -235,7 +235,8 @@ flowchart TB
 |<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15"> Figma Design|사용자 흐름, 와이어프레임, 반응형 UI와 컴포넌트를 설계했습니다. 항공권 카드, 검색 팝업, 선택 요약처럼 상태 변화가 있는 화면을 정리했습니다.|
 |<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15"> Figma Make|검색, 팝업, 화면 전환의 인터랙션을 빠르게 프로토타이핑하고 구현 방향을 확인했습니다.|
 |<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/figma.webp" alt="" width="15" height="15"> Figma Sites|디자인 결과를 웹 형태로 확인하고 공유하는 데 활용했습니다.|
-|<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe\\\_Photoshop\\\_CC\\\_icon.svg/3840px-Adobe\\\_Photoshop\\\_CC\\\_icon.svg.png?utm\\\_source=ko.wikipedia.org\\\&amp;utm\\\_campaign=index\\\&amp;utm\\\_content=thumbnail" alt="" width="15" height="15"> Photoshop|프로젝트의 시각 자료 편집에 활용했습니다.|
+|<img src="<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/0b9830fd-c088-4440-8ac2-f2aec925d6c7" />
+" alt="" width="15" height="15"> Photoshop|프로젝트의 시각 자료 편집에 활용했습니다.|
 |<img src="https://stock.mk.co.kr/photos/20230131/AKR20230130074900017\\\_01\\\_i\\\_P4.jpg" alt="" width="15" height="15"> Codex|디자인 시안을 바탕으로 HTML·CSS·JavaScript를 수정하고, 반응형 레이아웃과 모션을 구현하며 화면별 동작을 점검하는 데 활용했습니다.|
 |<img src="https://stock.mk.co.kr/photos/20230131/AKR20230130074900017\\\_01\\\_i\\\_P4.jpg" alt="" width="15" height="15"> ChatGPT · <img src="https://www.joint.now/mcp/img/claude.webp" alt="" width="15" height="15"> Claude|ChatGPT로 문제 가설, 사용자 흐름, 문구와 실험 설계를 구체화했습니다. Claude로 요구사항, 코드·문서를 검토하고 구현 대안을 탐색했습니다.|
 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" width="15" height="15"> VS Code · <img src="https://api.iconify.design/simple-icons/git.svg?color=%23717D8F" alt="" width="15" height="15"> Git · <img src="https://i.namu.wiki/i/nJLEdQCIL5c8XMh7dYQW-bcX8BkLqKZGw0R2fOMDX2IKQadQAWZipD2OeV7158IXJo1eVcy4XiCOTiKvjtsESg.webp" alt="" width="15" height="15"> GitHub|로컬 코드 편집과 디버깅, 변경 이력 관리 및 팀 협업에 활용했습니다.|
