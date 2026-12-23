@@ -1,4 +1,4 @@
-<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a4429ad-eda0-47a3-9646-c418266b3c16" /># 안녕하세요, 이준용입니다. </br> 프로덕트 디자이너(UX/UI)로 성장하고 있어요. 👋
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/c95c9bab-62dc-4b99-a712-91136ae5d0e1" /># 안녕하세요, 이준용입니다. </br> 프로덕트 디자이너(UX/UI)로 성장하고 있어요. 👋
 
 사람들에게 꼭 필요하고 오래 사랑받는 IT 제품과 서비스를 만드는 데 관심이 많습니다.
 
