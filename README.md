@@ -16,7 +16,7 @@
 **작업 범위** : 문제 정의, 여행지 탐색과 항공권 선택 흐름 설계, Figma 프로토타이핑, 반응형 웹 퍼블리싱  
 **플랫폼** : Web · Mobile Web
 
-[웹사이트 보기](https://ljy501.cafe24.com/gaboja-go-main) · [Figma 디자인 보기](https://www.figma.com/design/M73Tb0qhNXzZdj1SsIRg4g/가보자GO---Design?node-id=0-1&t=DsvSIDmii7FtzswX-1)
+[웹사이트 보기](https://gaboja-go-frontend-umber.vercel.app/) · [Figma 디자인 보기](https://www.figma.com/design/M73Tb0qhNXzZdj1SsIRg4g/가보자GO---Design?node-id=0-1&t=DsvSIDmii7FtzswX-1)
 
 </br></br>
 
