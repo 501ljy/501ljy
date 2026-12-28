@@ -65,8 +65,8 @@
 
 이 사용자가 하려는 일은 **지금 정해 둔 조건으로 갈 수 있는 도시를 찾고, 항공권 가격과 출도착 시간을 비교해 실제로 고려할 만한 후보를 좁히는 것**입니다.
 
-- **목적지를 열어 둔 채 탐색하는 행동이 관찰됐습니다.** Expedia Group과 Luth Research의 2023년 7개 시장 온라인 여행 예약자 조사에서 **59%**가 여행 초기 특정 목적지를 정하지 않았거나 여러 목적지를 고려했습니다. 한국은 조사에 포함되지 않았으며, 이 수치는 여행 초기의 탐색 행동을 이해하는 참고 근거로 활용했습니다. [Expedia Group·Luth Research, *The Path to Purchase*](https://partner.expediagroup.com/content/dam/unified/partner/documents/reports/2023-reports/report-path-to-Purchase-2023-final_en-us.pdf#page=10)
-- **한국 여행자에게도 항공권 가격은 목적지를 고르는 기준 중 하나였습니다.** Skyscanner의 2023–2024 조사에서 2024년 해외여행 목적지를 정할 때 가장 큰 영향을 주는 비용 항목으로 한국 응답자의 **24%**가 항공권 비용을, **26%**가 숙박 비용을 꼽았습니다. 목적지를 탐색하는 단계에서 후보별 항공권 가격을 함께 보여주는 설계의 참고 근거로 삼았습니다. [Skyscanner, *Horizons 2023–2024*, 20쪽](https://www.partners.skyscanner.net/hubfs/Skyscanner%20Horizons%202023-2024.pdf#page=20)
+- **목적지를 열어 둔 채 탐색하는 행동이 관찰됐습니다.** Expedia Group과 Luth Research의 2023년 7개 시장 온라인 여행 예약자 조사에서 59%가 여행 초기 특정 목적지를 정하지 않았거나 여러 목적지를 고려했습니다. 한국은 조사에 포함되지 않았으며, 이 수치는 여행 초기의 탐색 행동을 이해하는 참고 근거로 활용했습니다. [Expedia Group·Luth Research, *The Path to Purchase*](https://partner.expediagroup.com/content/dam/unified/partner/documents/reports/2023-reports/report-path-to-Purchase-2023-final_en-us.pdf#page=10)
+- **한국 여행자에게도 항공권 가격은 목적지를 고르는 기준 중 하나였습니다.** Skyscanner의 2023–2024 조사에서 2024년 해외여행 목적지를 정할 때 가장 큰 영향을 주는 비용 항목으로 한국 응답자의 24%가 항공권 비용을, 26%가 숙박 비용을 꼽았습니다. 목적지를 탐색하는 단계에서 후보별 항공권 가격을 함께 보여주는 설계의 참고 근거로 삼았습니다. [Skyscanner, *Horizons 2023–2024*, 20쪽](https://www.partners.skyscanner.net/hubfs/Skyscanner%20Horizons%202023-2024.pdf#page=20)
 
 이 배경을 바탕으로, 오픈서베이에서는 여행자가 **어떤 조건을 정한 상태로 탐색을 시작했고, 후보를 찾고 비교하는 과정에서 어느 단계가 가장 어려웠는지** 살펴봤습니다.
 
