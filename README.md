@@ -72,9 +72,9 @@
 
 사용자 정의와 설계 방향을 살펴볼 때 다음 조사 결과를 참고했습니다.
 
-- 오픈서베이 패널 213명 중 **83.6%**는 구체적 목적지가 미정이거나 여러 후보를 고려했습니다. 목적지 미정과 복수 후보를 합산한 결과이며, 아래 설문 표에 문항별 응답을 정리했습니다.
-- Expedia Group·Luth Research의 2023년 7개 시장 조사에서는 **59%**가 여행 초기 특정 목적지를 정하지 않았거나 여러 목적지를 고려했습니다. 한국은 조사에 포함되지 않아 탐색 행동을 이해하기 위한 참고 자료로 활용했습니다. [Expedia Group·Luth Research, *The Path to Purchase*](https://partner.expediagroup.com/content/dam/unified/partner/documents/reports/2023-reports/report-path-to-Purchase-2023-final_en-us.pdf#page=10)
-- Skyscanner의 2023–2024 조사에서 한국 응답자의 **24%**는 해외여행 목적지를 정할 때 항공권 비용을 주요 영향 요인으로 꼽았습니다. 이를 여행지 후보와 항공권 가격을 함께 보여주는 설계의 참고 근거로 삼았습니다. [Skyscanner, *Horizons 2023–2024*, 20쪽](https://www.partners.skyscanner.net/hubfs/Skyscanner%20Horizons%202023-2024.pdf#page=20)
+- 오픈서베이 패널 213명 중 83.6%는 구체적 목적지가 미정이거나 여러 후보를 고려했습니다. 목적지 미정과 복수 후보를 합산한 결과이며, 아래 설문 표에 문항별 응답을 정리했습니다.
+- Expedia Group·Luth Research의 2023년 7개 시장 조사에서는 59%가 여행 초기 특정 목적지를 정하지 않았거나 여러 목적지를 고려했습니다. 한국은 조사에 포함되지 않아 탐색 행동을 이해하기 위한 참고 자료로 활용했습니다. [Expedia Group·Luth Research, *The Path to Purchase*](https://partner.expediagroup.com/content/dam/unified/partner/documents/reports/2023-reports/report-path-to-Purchase-2023-final_en-us.pdf#page=10)
+- Skyscanner의 2023–2024 조사에서 한국 응답자의 24%는 해외여행 목적지를 정할 때 항공권 비용을 주요 영향 요인으로 꼽았습니다. 이를 여행지 후보와 항공권 가격을 함께 보여주는 설계의 참고 근거로 삼았습니다. [Skyscanner, *Horizons 2023–2024*, 20쪽](https://www.partners.skyscanner.net/hubfs/Skyscanner%20Horizons%202023-2024.pdf#page=20)
 
 이 배경을 바탕으로 오픈서베이 조사에서는 여행자가 어떤 조건을 정한 채 탐색을 시작하는지, 후보를 찾고 비교하는 과정에서 어느 단계에 어려움을 느끼는지 살펴봤습니다.
 
